@@ -4,6 +4,10 @@
 
 [spriteai-org](https://github.com/spriteai-org) is the official GitHub organization for [SpriteAI.io](https://spriteai.io).
 
+## Try a playable CC0 example
+
+[Honeybell Seaside Farm](https://github.com/spriteai-org/free-cc0-pixel-game-kits) opens in Godot 4.3 or newer. Press F5 to watch the farmer walk, then use the arrow keys to take over. The same repository includes Emberforge Outpost and Christmas Village. The kits use AI-generated graphics and sound effects and are released under CC0 1.0.
+
 ## Install the [SpriteAI.io skill](https://github.com/spriteai-org/spriteai-skill)
 
 ```bash
@@ -18,7 +22,7 @@ For a manual Claude Code installation, clone the repository into your personal s
 git clone https://github.com/spriteai-org/spriteai-skill ~/.claude/skills/spriteai-skill
 ```
 
-Then [connect the hosted MCP server](https://github.com/spriteai-org/spriteai-mcp#quick-setup) to quote work, generate assets and export them to your project.
+Then [connect the hosted MCP server](https://github.com/spriteai-org/spriteai-mcp#quick-setup) to use 33 tools from Claude Code, Cursor or Codex. Quote a job, animate a character, add a frame-synced WAV effect and export to your engine.
 
 ---
 
@@ -54,17 +58,17 @@ Then [connect the hosted MCP server](https://github.com/spriteai-org/spriteai-mc
 - **[Sprite Sheet Slicer](https://spriteai.io/sprite-sheet-slicer)** — grid, auto-detect, and atlas slicing with GIF, PNG, Sparrow XML, and Godot `.tres` export
 - **[GIF to Sprite Sheet](https://spriteai.io/gif-to-sprite)** — unpack animated GIFs into aligned sprite sheets locally in the browser
 - **[Video to Sprite Sheet](https://spriteai.io/video-to-sprite-sheet)** — convert local MP4/WebM clips into sprite frames without uploading to a server
-- **[Free sprite sheets](https://spriteai.io/free-sprite-sheets)** — six pixel art and illustrated character packs released under CC0 1.0 Public Domain (zero attribution)
+- **[Free sprite sheets](https://spriteai.io/free-sprite-sheets)** — browse 237 entries from three CC0 1.0 game kits, preview animations, listen to 17 WAV effects or download one of six starter packs
 
 ---
 
-## Pricing, Commercial Rights & Privacy Facts
+## Credits, privacy and commercial use
 
-- The $0 Free plan includes permanent royalty-free commercial game rights (no attribution required) and a private workspace by default. These rights apply worldwide on every plan. Free accounts get 30 welcome credits, 20 credits per month and a daily check-in bonus (20 credits per week). No card is required.
-- **Subscriptions:** Starter **$12/mo** (`$96/yr`, 400 credits/mo, resets monthly), Pro **$29/mo** (`$264/yr`, 1,800 credits/mo, **1-month rollover**), Studio **$79/mo** (`$768/yr`, 6,400 credits/mo, **1-month rollover**).
-- **One-time, non-expiring credit packs:** Mini **$5** (50), Small **$12** (200), Medium **$29** (1,000), Large **$79** (3,500), XL **$199** (12,000).
-- Multi-character Batch requires a paid subscription or a one-time credit pack ($5 or more). Either purchase also skips the 10-second free wait.
-- **Zero AI training & private library:** SpriteAI.io never trains AI models on user uploaded or generated artwork, never publishes your generations to a public gallery, and automatically refunds credits on failed runs. Details: [spriteai.io/pricing](https://spriteai.io/pricing) · [spriteai.io/terms](https://spriteai.io/terms).
+- The $0 Free plan includes 15 welcome credits once, including 5 available before sign-in. Daily check-ins add up to 20 credits per week. Each award lasts seven days.
+- A one-time pack of $5 or more permanently unlocks Pro quality, longer animations (12 illustrated or 16 pixel frames) and multi-character Batch. Pack credits never expire and the 10-second Free wait is removed.
+- Every plan includes a private workspace by default and permanent, royalty-free commercial rights without attribution. Check [current prices](https://spriteai.io/pricing) and [usage rights](https://spriteai.io/terms).
+
+**[Holiday & Year-End Sale](https://spriteai.io/christmas-sale)** runs through Jan 6, 2027 at 23:59 UTC. The $19 Holiday Pack includes 800 non-expiring credits, limited to one pack per workspace. Starter, Pro and Studio annual plans get an extra 15% off the first year.
 
 ---
 
